@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vertical-subtitle-check"
+version = "0.1.0"
+description = "Lint SRT subtitles for vertical short-form video"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+
+[project.scripts]
+vertical-subtitle-check = "vertical_subtitle_check:main"
+
+[tool.setuptools]
+py-modules = ["vertical_subtitle_check"]
